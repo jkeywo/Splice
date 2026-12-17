@@ -4,6 +4,12 @@
 
 Splice runs in a desktop browser with WebGL 2. The editor processes models and textures locally. The published site contains the editor and a procedurally generated motor. It has no asset upload service.
 
+## Browse your library
+
+Press **A** or choose **Assets**, then point Splice at a folder of extracted models. Search by name or narrow the list by folder and format. Drag a thumbnail to the grid or a visible surface. Double-click to place the model beside the assembly. Your first addition replaces the untouched sample motor and can be undone.
+
+Drag the upper edge to resize the browser. Previews are made locally as you scroll. Refresh after changing files. **Forget folder** clears the selected library and its thumbnail cache. Browser permissions may need renewing when you return.
+
 ## Start a kitbash
 
 Import static FBX, GLB, glTF, OBJ, STL, PLY, DAE, 3DS and 3MF files. Select any external textures, material files and buffers with the model. You can also choose a folder or select source meshes from a classic Unity package. Native Unity prefabs and compiled game files need conversion first. For Unreal content, export GLB from the Unreal Editor.
@@ -12,8 +18,11 @@ Choose **Texture folders** to remember the images in a pack. The editor searches
 
 | Control | Action |
 | --- | --- |
+| A | Open or close the asset browser |
 | Space or W / E / R | Cycle the widgets or choose move, rotate or scale |
-| V | Drag a vertex to one on another part, or click two vertices |
+| Hold Shift while dragging | Move in whole units, rotate in 15° steps or scale all axes proportionally |
+| V with a part selected | Drag a vertex to one on another part, or click two vertices |
+| V with a plane selected | Click a vertex to move the plane through it at its current angle |
 | C | Add and select a plane |
 | B | Click a face to align the plane and keep the face intact |
 | Esc | Leave snapping or return from plane editing to the part |

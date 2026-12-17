@@ -12,6 +12,14 @@ Press **Ctrl+G** to keep the selection as a named group. **C** adds one shared p
 
 Click a member in the expanded Scene list to edit it separately. The parent name in the Inspector takes you back to the group. **Ctrl+Shift+G** separates the members and copies the shared cuts onto each one. Grouped projects use version 4 and need an updated editor. Earlier projects still open.
 
+### Scene tree
+
+Folders show the total part count. The orange lines trace the path to your selection. Hover over a name to see its full path. Drag the right edge of Scene to give long names more room, or double-click the edge to reset it.
+
+Click an arrow to fold or expand a group. **Alt+click** includes its subgroups. The double arrows by Scene fold or expand the entire tree. Folding keeps your selection and leaves the models visible. Projects remember folded groups.
+
+With the tree focused, **Up** and **Down** select rows. **Right** opens a group or enters it. **Left** folds a group or selects its parent. **H** toggles visibility.
+
 ## Browse your library
 
 Press **A** or choose **Assets**, then point Splice at a folder of extracted models. Search by name or narrow the list by folder and format. Drag a thumbnail to the grid or a visible surface. Double-click to place the model beside the assembly. Your first addition replaces the untouched sample motor and can be undone.

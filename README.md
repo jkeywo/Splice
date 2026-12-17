@@ -4,6 +4,14 @@
 
 Splice runs in a desktop browser with WebGL 2. The editor processes models and textures locally. The published site contains the editor and a procedurally generated motor. It has no asset upload service.
 
+## Select, group and cut
+
+Hold **Shift** or **Ctrl** and click objects in the viewport or Scene list to build a selection. **Ctrl+A** selects visible top-level objects. Move, rotate and scale the selection from its common centre.
+
+Press **Ctrl+G** to keep the selection as a named group. **C** adds one shared plane to the group. On a multiple selection, **C** groups the objects and cuts them in one step. Existing cuts on each member stay editable.
+
+Click a member in the expanded Scene list to edit it separately. The parent name in the Inspector takes you back to the group. **Ctrl+Shift+G** separates the members and copies the shared cuts onto each one. Grouped projects use version 4 and need an updated editor. Earlier projects still open.
+
 ## Browse your library
 
 Press **A** or choose **Assets**, then point Splice at a folder of extracted models. Search by name or narrow the list by folder and format. Drag a thumbnail to the grid or a visible surface. Double-click to place the model beside the assembly. Your first addition replaces the untouched sample motor and can be undone.
@@ -19,11 +27,13 @@ Choose **Texture folders** to remember the images in a pack. The editor searches
 | Control | Action |
 | --- | --- |
 | A | Open or close the asset browser |
+| Shift-click or Ctrl-click | Add or remove an object from the selection |
+| Ctrl + G / Ctrl + Shift + G | Group / ungroup the selection |
 | Space or W / E / R | Cycle the widgets or choose move, rotate or scale |
 | Hold Shift while dragging | Move in whole units, rotate in 15° steps or scale all axes proportionally |
 | V with a part selected | Drag a vertex to one on another part, or click two vertices |
 | V with a plane selected | Click a vertex to move the plane through it at its current angle |
-| C | Add and select a plane |
+| C | Add a plane to a part or group, or group and cut the selection |
 | B | Click a face to align the plane and keep the face intact |
 | Esc | Leave snapping or return from plane editing to the part |
 | F | Frame the visible parts |

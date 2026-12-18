@@ -18,6 +18,10 @@ If a translucent cut guide covers a grouped part, click once to select the guide
 
 ### Scene tree
 
+Drag a part or group by its name onto a folder to join it, or onto **Move to Scene** above the list to leave all groups. Drop on the upper or lower half of a part to place the selection before or after it. Dragging a selected row moves the selection together.
+
+World position, orientation and scale stay fixed. Parts keep their own cuts and inherit the new group's visibility and shared cuts. Empty folders disappear. **Ctrl+Z** undoes the entire move.
+
 Folders show the total part count. The orange lines trace the path to your selection. Hover over a name to see its full path. Drag the right edge of Scene to give long names more room, or double-click the edge to reset it.
 
 Click an arrow to fold or expand a group. **Alt+click** includes its subgroups. The double arrows by Scene fold or expand the entire tree. Folding keeps your selection and leaves the models visible. Projects remember folded groups.

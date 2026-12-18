@@ -10,7 +10,11 @@ Hold **Shift** or **Ctrl** and click objects in the viewport or Scene list to bu
 
 Press **Ctrl+G** to keep the selection as a named group. **C** adds one shared plane to the group. On a multiple selection, **C** groups the objects and cuts them in one step. Existing cuts on each member stay editable.
 
-Click a member in the expanded Scene list to edit it separately. The parent name in the Inspector takes you back to the group. **Ctrl+Shift+G** separates the members and copies the shared cuts onto each one. Grouped projects use version 4 and need an updated editor. Earlier projects still open.
+Click a grouped part in the viewport to select the whole assembly. With the group selected, click any member to edit it separately. **Double-click** a part to select it directly, even inside nested groups. The Scene tree opens the path to that part. **Esc** or the parent name in the Inspector takes you up one level.
+
+If a translucent cut guide covers a grouped part, click once to select the guide or double-click to select the part behind it.
+
+**Ctrl+Shift+G** separates the members and copies the shared cuts onto each one. Grouped projects use version 4 and need an updated editor. Earlier projects still open.
 
 ### Scene tree
 

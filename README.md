@@ -4,6 +4,10 @@
 
 Splice runs in a desktop browser with WebGL 2. The editor processes models and textures locally. The published site contains the editor and a procedurally generated motor. It has no asset upload service.
 
+## Camera views
+
+Click **X**, **Y** or **Z** at the top left of the viewport for right, top or front orthographic views. Right-drag to pan, scroll to zoom and press **F** to frame the scene. Click **Perspective** (**P** in narrow windows) to return to the previous orbit angle.
+
 ## Select, group and cut
 
 Hold **Shift** or **Ctrl** and click objects in the viewport or Scene list to build a selection. **Ctrl+A** selects visible top-level objects. Move, rotate and scale the selection from its common centre.
